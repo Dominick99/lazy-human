@@ -1,0 +1,1645 @@
+{
+    "objs": {
+        "247136_OvenFactory": {
+            "active": true,
+            "dof_matrix_translation": [
+                [
+                    0.9999999999999997,
+                    0.0,
+                    1.862645326866639e-08
+                ],
+                [
+                    -5.06553907994863e-16,
+                    0.0,
+                    2.7195403262680857e-08
+                ],
+                [
+                    1.862645326866639e-08,
+                    0.0,
+                    8.881784197001252e-16
+                ]
+            ],
+            "dof_rotation_axis": null,
+            "generator": "OvenFactory(7172603)",
+            "obj": "OvenFactory(7172603).spawn_asset(782150)",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 1,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "-Subpart(top)",
+                            "Subpart(bottom)",
+                            "-Subpart(front)",
+                            "-Subpart(back)"
+                        ],
+                        "margin": 0,
+                        "parent_tags": [
+                            "-Subpart(ceiling)",
+                            "Subpart(support)",
+                            "Subpart(visible)",
+                            "-Subpart(wall)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 0,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "Subpart(back)",
+                            "-Subpart(front)",
+                            "-Subpart(top)"
+                        ],
+                        "margin": 0.07,
+                        "parent_tags": [
+                            "Subpart(visible)",
+                            "-Subpart(support)",
+                            "Subpart(wall)",
+                            "-Subpart(ceiling)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(furniture)",
+                "Semantics(object)",
+                "Semantics(placeholder-bbox)",
+                "Semantics(kitchen-appliance)",
+                "FromGenerator(OvenFactory)",
+                "-Semantics(room)"
+            ]
+        },
+        "283408_SingleCabinetFactory": {
+            "active": true,
+            "dof_matrix_translation": [
+                [
+                    0.9999999999999997,
+                    0.0,
+                    1.862645326866639e-08
+                ],
+                [
+                    -5.06553907994863e-16,
+                    0.0,
+                    2.7195403262680857e-08
+                ],
+                [
+                    1.862645326866639e-08,
+                    0.0,
+                    8.881784197001252e-16
+                ]
+            ],
+            "dof_rotation_axis": null,
+            "generator": "SingleCabinetFactory(6749188)",
+            "obj": "SingleCabinetFactory(6749188).spawn_asset(1471233)",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 1,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "-Subpart(top)",
+                            "Subpart(bottom)",
+                            "-Subpart(front)",
+                            "-Subpart(back)"
+                        ],
+                        "margin": 0,
+                        "parent_tags": [
+                            "-Subpart(ceiling)",
+                            "Subpart(support)",
+                            "Subpart(visible)",
+                            "-Subpart(wall)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 0,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "Subpart(back)",
+                            "-Subpart(front)",
+                            "-Subpart(top)"
+                        ],
+                        "margin": 0.07,
+                        "parent_tags": [
+                            "Subpart(visible)",
+                            "-Subpart(support)",
+                            "Subpart(wall)",
+                            "-Subpart(ceiling)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(furniture)",
+                "Semantics(object)",
+                "FromGenerator(SingleCabinetFactory)",
+                "Semantics(real-placeholder)",
+                "Semantics(storage)",
+                "Semantics(asset-placeholder-for-children)",
+                "-Semantics(room)"
+            ]
+        },
+        "30918_JarFactory": {
+            "active": true,
+            "dof_matrix_translation": [
+                [
+                    1.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "dof_rotation_axis": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "generator": "JarFactory(4733920)",
+            "obj": "JarFactory(4733920).spawn_asset(5895532)",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 0,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "-Subpart(top)",
+                            "Subpart(bottom)",
+                            "-Subpart(front)",
+                            "-Subpart(back)"
+                        ],
+                        "margin": 0,
+                        "parent_tags": [
+                            "Subpart(support)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "283408_SingleCabinetFactory",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "FromGenerator(JarFactory)",
+                "Semantics(object)",
+                "-Semantics(room)",
+                "Semantics(food-pantry)",
+                "Semantics(handheld-item)",
+                "Semantics(kitchen-counter-item)"
+            ]
+        },
+        "380977_CeilingLightFactory": {
+            "active": true,
+            "dof_matrix_translation": [
+                [
+                    1.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "dof_rotation_axis": [
+                0.0,
+                0.0,
+                -1.0
+            ],
+            "generator": "CeilingLightFactory(3781790)",
+            "obj": "CeilingLightFactory(3781790).spawn_asset(3225651)",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 1,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "-Subpart(back)",
+                            "-Subpart(front)",
+                            "Subpart(top)",
+                            "-Subpart(bottom)"
+                        ],
+                        "margin": 0,
+                        "parent_tags": [
+                            "-Subpart(support)",
+                            "Subpart(ceiling)",
+                            "Subpart(visible)",
+                            "-Subpart(wall)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(lighting)",
+                "Semantics(object)",
+                "Semantics(no-rotation)",
+                "Semantics(single-generator)",
+                "Semantics(ceiling-light)",
+                "FromGenerator(CeilingLightFactory)",
+                "Semantics(no-children)",
+                "-Semantics(room)"
+            ]
+        },
+        "417490_CanFactory": {
+            "active": true,
+            "dof_matrix_translation": [
+                [
+                    1.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "dof_rotation_axis": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "generator": "CanFactory(2922471)",
+            "obj": "CanFactory(2922471).spawn_asset(5762700)",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 4,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "-Subpart(top)",
+                            "Subpart(bottom)",
+                            "-Subpart(front)",
+                            "-Subpart(back)"
+                        ],
+                        "margin": 0,
+                        "parent_tags": [
+                            "Subpart(support)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "283408_SingleCabinetFactory",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "FromGenerator(CanFactory)",
+                "Semantics(object)",
+                "Semantics(food-pantry)",
+                "Semantics(handheld-item)",
+                "-Semantics(room)"
+            ]
+        },
+        "713765_CeilingLightFactory": {
+            "active": true,
+            "dof_matrix_translation": [
+                [
+                    1.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.9999999963687379,
+                    -6.025995367909238e-05
+                ],
+                [
+                    0.0,
+                    -6.025995367909238e-05,
+                    3.6312619577927308e-09
+                ]
+            ],
+            "dof_rotation_axis": [
+                -0.0,
+                -6.025995378850222e-05,
+                -0.999999998184369
+            ],
+            "generator": "CeilingLightFactory(3781790)",
+            "obj": "CeilingLightFactory(3781790).spawn_asset(9326237)",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 0,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "-Subpart(back)",
+                            "-Subpart(front)",
+                            "Subpart(top)",
+                            "-Subpart(bottom)"
+                        ],
+                        "margin": 0,
+                        "parent_tags": [
+                            "-Subpart(support)",
+                            "Subpart(ceiling)",
+                            "Subpart(visible)",
+                            "-Subpart(wall)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(lighting)",
+                "Semantics(object)",
+                "Semantics(no-rotation)",
+                "Semantics(single-generator)",
+                "Semantics(ceiling-light)",
+                "FromGenerator(CeilingLightFactory)",
+                "Semantics(no-children)",
+                "-Semantics(room)"
+            ]
+        },
+        "750266_BottleFactory": {
+            "active": true,
+            "dof_matrix_translation": [
+                [
+                    1.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "dof_rotation_axis": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "generator": "BottleFactory(4820494)",
+            "obj": "BottleFactory(4820494).spawn_asset(1170783)",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 4,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "-Subpart(top)",
+                            "Subpart(bottom)",
+                            "-Subpart(front)",
+                            "-Subpart(back)"
+                        ],
+                        "margin": 0,
+                        "parent_tags": [
+                            "Subpart(support)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "283408_SingleCabinetFactory",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(object)",
+                "Semantics(bathroom-item)",
+                "FromGenerator(BottleFactory)",
+                "Semantics(food-pantry)",
+                "Semantics(handheld-item)",
+                "-Semantics(room)"
+            ]
+        },
+        "763782_CanFactory": {
+            "active": true,
+            "dof_matrix_translation": [
+                [
+                    1.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "dof_rotation_axis": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "generator": "CanFactory(1624951)",
+            "obj": "CanFactory(1624951).spawn_asset(4683398)",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 0,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "-Subpart(top)",
+                            "Subpart(bottom)",
+                            "-Subpart(front)",
+                            "-Subpart(back)"
+                        ],
+                        "margin": 0,
+                        "parent_tags": [
+                            "Subpart(support)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "283408_SingleCabinetFactory",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "FromGenerator(CanFactory)",
+                "Semantics(object)",
+                "Semantics(food-pantry)",
+                "Semantics(handheld-item)",
+                "-Semantics(room)"
+            ]
+        },
+        "799101_CeilingLightFactory": {
+            "active": true,
+            "dof_matrix_translation": [
+                [
+                    1.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.9999999963687379,
+                    -6.025995367909238e-05
+                ],
+                [
+                    0.0,
+                    -6.025995367909238e-05,
+                    3.6312619577927308e-09
+                ]
+            ],
+            "dof_rotation_axis": [
+                -0.0,
+                -6.025995378850222e-05,
+                -0.999999998184369
+            ],
+            "generator": "CeilingLightFactory(3781790)",
+            "obj": "CeilingLightFactory(3781790).spawn_asset(3452233)",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 0,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "-Subpart(back)",
+                            "-Subpart(front)",
+                            "Subpart(top)",
+                            "-Subpart(bottom)"
+                        ],
+                        "margin": 0,
+                        "parent_tags": [
+                            "-Subpart(support)",
+                            "Subpart(ceiling)",
+                            "Subpart(visible)",
+                            "-Subpart(wall)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(lighting)",
+                "Semantics(object)",
+                "Semantics(no-rotation)",
+                "Semantics(single-generator)",
+                "Semantics(ceiling-light)",
+                "FromGenerator(CeilingLightFactory)",
+                "Semantics(no-children)",
+                "-Semantics(room)"
+            ]
+        },
+        "84030_CeilingLightFactory": {
+            "active": true,
+            "dof_matrix_translation": [
+                [
+                    1.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.9999999963687379,
+                    -6.025995367909238e-05
+                ],
+                [
+                    0.0,
+                    -6.025995367909238e-05,
+                    3.6312619577927308e-09
+                ]
+            ],
+            "dof_rotation_axis": [
+                -0.0,
+                -6.025995378850222e-05,
+                -0.999999998184369
+            ],
+            "generator": "CeilingLightFactory(3781790)",
+            "obj": "CeilingLightFactory(3781790).spawn_asset(7636463)",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 0,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "-Subpart(back)",
+                            "-Subpart(front)",
+                            "Subpart(top)",
+                            "-Subpart(bottom)"
+                        ],
+                        "margin": 0,
+                        "parent_tags": [
+                            "-Subpart(support)",
+                            "Subpart(ceiling)",
+                            "Subpart(visible)",
+                            "-Subpart(wall)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(lighting)",
+                "Semantics(object)",
+                "Semantics(no-rotation)",
+                "Semantics(single-generator)",
+                "Semantics(ceiling-light)",
+                "FromGenerator(CeilingLightFactory)",
+                "Semantics(no-children)",
+                "-Semantics(room)"
+            ]
+        },
+        "876550_BookStackFactory": {
+            "active": true,
+            "dof_matrix_translation": [
+                [
+                    1.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "dof_rotation_axis": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "generator": "BookStackFactory(8069004)",
+            "obj": "BookStackFactory(8069004).spawn_asset(7541539)",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 1,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "-Subpart(back)",
+                            "-Subpart(front)",
+                            "-Subpart(top)",
+                            "Subpart(bottom)"
+                        ],
+                        "margin": 0,
+                        "parent_tags": [
+                            "Subpart(support)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "283408_SingleCabinetFactory",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "FromGenerator(BookStackFactory)",
+                "Semantics(object)",
+                "Semantics(real-placeholder)",
+                "Semantics(office-shelf-item)",
+                "Semantics(handheld-item)",
+                "-Semantics(room)"
+            ]
+        },
+        "890994_CanFactory": {
+            "active": true,
+            "dof_matrix_translation": [
+                [
+                    1.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "dof_rotation_axis": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "generator": "CanFactory(6707258)",
+            "obj": "CanFactory(6707258).spawn_asset(786937)",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 4,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "-Subpart(top)",
+                            "Subpart(bottom)",
+                            "-Subpart(front)",
+                            "-Subpart(back)"
+                        ],
+                        "margin": 0,
+                        "parent_tags": [
+                            "Subpart(support)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "283408_SingleCabinetFactory",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "FromGenerator(CanFactory)",
+                "Semantics(object)",
+                "Semantics(food-pantry)",
+                "Semantics(handheld-item)",
+                "-Semantics(room)"
+            ]
+        },
+        "983052_DeskLampFactory": {
+            "active": true,
+            "dof_matrix_translation": [
+                [
+                    0.9999997616401088,
+                    2.8102305376655448e-08,
+                    -0.0004882210908006702
+                ],
+                [
+                    2.8102305376655448e-08,
+                    0.9999999966867766,
+                    5.7560599315766405e-05
+                ],
+                [
+                    -0.0004882210908006702,
+                    5.7560599315766405e-05,
+                    2.416731144094797e-07
+                ]
+            ],
+            "dof_rotation_axis": [
+                0.00048822114979563667,
+                -5.756060627119232e-05,
+                0.9999998791634355
+            ],
+            "generator": "DeskLampFactory(698006)",
+            "obj": "DeskLampFactory(698006).spawn_asset(4877250)",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": 0,
+                    "parent_plane_idx": 115,
+                    "relation": {
+                        "check_z": true,
+                        "child_tags": [
+                            "-Subpart(back)",
+                            "-Subpart(front)",
+                            "-Subpart(top)",
+                            "Subpart(bottom)"
+                        ],
+                        "margin": 0,
+                        "parent_tags": [
+                            "-Subpart(bottom)",
+                            "-Subpart(front)",
+                            "Subpart(top)",
+                            "-Subpart(back)"
+                        ],
+                        "relation_type": "StableAgainst",
+                        "rev_normal": false
+                    },
+                    "target_name": "283408_SingleCabinetFactory",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "FromGenerator(DeskLampFactory)",
+                "Semantics(lighting)",
+                "Semantics(object)",
+                "-Semantics(room)"
+            ]
+        },
+        "bathroom_0/0": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "bathroom_0/0.meshed",
+            "polygon": "<not-serialized>",
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Door"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "living-room_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Wall"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Wall"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "bedroom_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Wall"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "dining-room_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(bathroom)",
+                "Semantics(room)",
+                "SpecificObject(name='bathroom_0/0')"
+            ]
+        },
+        "bedroom_0/0": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "bedroom_0/0.meshed",
+            "polygon": "<not-serialized>",
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Door"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "living-room_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Wall"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Wall"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "bathroom_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Wall"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "dining-room_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(room)",
+                "SpecificObject(name='bedroom_0/0')",
+                "Semantics(bedroom)"
+            ]
+        },
+        "dining-room_0/0": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "dining-room_0/0.meshed",
+            "polygon": "<not-serialized>",
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Door"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "living-room_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Open"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Wall"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "bedroom_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Wall"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "bathroom_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(room)",
+                "SpecificObject(name='dining-room_0/0')",
+                "Semantics(dining-room)"
+            ]
+        },
+        "door": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "door",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "bathroom_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "living-room_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(door)"
+            ]
+        },
+        "door.001": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "door.001",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "bedroom_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "living-room_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(door)"
+            ]
+        },
+        "door.002": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "door.002",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "dining-room_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "living-room_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(door)"
+            ]
+        },
+        "entrance": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "entrance",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "living-room_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(door)"
+            ]
+        },
+        "kitchen_0/0": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "kitchen_0/0.meshed",
+            "polygon": "<not-serialized>",
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Wall"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "living-room_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Wall"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "bedroom_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Wall"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "bathroom_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Open"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "dining-room_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(room)",
+                "Semantics(kitchen)",
+                "SpecificObject(name='kitchen_0/0')"
+            ]
+        },
+        "living-room_0/0": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "living-room_0/0.meshed",
+            "polygon": "<not-serialized>",
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Wall"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Door"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "bedroom_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Door"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "bathroom_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "connector_types": [
+                            "Door"
+                        ],
+                        "relation_type": "RoomNeighbour"
+                    },
+                    "target_name": "dining-room_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(living-room)",
+                "Semantics(room)",
+                "SpecificObject(name='living-room_0/0')"
+            ]
+        },
+        "open": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "open",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "dining-room_0/0",
+                    "value": null
+                },
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(open)",
+                "Semantics(cutter)"
+            ]
+        },
+        "window": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.001": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.001",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.002": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.002",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "kitchen_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.003": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.003",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "bedroom_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.004": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.004",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "bedroom_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.005": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.005",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "bedroom_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.006": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.006",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "bedroom_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.007": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.007",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "bedroom_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.008": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.008",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "bathroom_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.009": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.009",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "bathroom_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.010": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.010",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "dining-room_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.011": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.011",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "dining-room_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.012": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.012",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "dining-room_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.013": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.013",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "living-room_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        },
+        "window.014": {
+            "active": true,
+            "dof_matrix_translation": null,
+            "dof_rotation_axis": null,
+            "generator": null,
+            "obj": "window.014",
+            "polygon": null,
+            "relations": [
+                {
+                    "child_plane_idx": null,
+                    "parent_plane_idx": null,
+                    "relation": {
+                        "relation_type": "CutFrom"
+                    },
+                    "target_name": "living-room_0/0",
+                    "value": null
+                }
+            ],
+            "tags": [
+                "Semantics(cutter)",
+                "Semantics(window)"
+            ]
+        }
+    }
+}

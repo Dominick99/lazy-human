@@ -1,0 +1,18 @@
+{
+  "infinigen_commit": "3a33ea7191a9cece395eb572ee6136643b3c2a80",
+  "seed": 0,
+  "configs": [
+    "fast_solve.gin",
+    "overhead.gin",
+    "studio.gin"
+  ],
+  "overrides": [
+    "compose_indoors.terrain_enabled=False",
+    "compose_indoors.invisible_room_ceilings_enabled=True",
+    "restrict_solving.restrict_parent_rooms=[\"Kitchen\"]",
+    "compose_indoors.hide_other_rooms_enabled=False",
+    "compose_indoors.solve_steps_large=24",
+    "compose_indoors.solve_steps_medium=8",
+    "compose_indoors.solve_steps_small=6"
+  ]
+}

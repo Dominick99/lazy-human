@@ -9,7 +9,7 @@ import tempfile
 
 
 HOUSES = Path("/houses")
-CONFIGS = ["fast_solve.gin", "overhead.gin", "studio.gin"]
+CONFIGS = ["no_objects.gin", "overhead.gin", "studio.gin"]
 OVERRIDES = [
     "compose_indoors.terrain_enabled=False",
     "compose_indoors.invisible_room_ceilings_enabled=True",
