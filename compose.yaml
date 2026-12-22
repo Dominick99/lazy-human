@@ -1,0 +1,8 @@
+services:
+  generate:
+    build:
+      context: ./house_generation
+    image: lazy-human-house-generator
+    platform: linux/amd64
+    volumes:
+      - ./houses:/houses
